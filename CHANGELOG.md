@@ -4,6 +4,13 @@ All notable changes to Inline List Edit are documented in this file.
 
 The project follows [Semantic Versioning](https://semver.org/).
 
+## [0.2.1] - 2026-12-09
+
+### Changed
+
+- The description shown in Administration → Extensions links to the source
+  code, the documentation and the issues on GitHub.
+
 ## [0.2.0] - 2026-11-20
 
 ### Added
@@ -66,6 +73,7 @@ The project follows [Semantic Versioning](https://semver.org/).
 - Long-text cells not opening from their empty area.
 - Pipeline changes failing `pipelineStage.valid` backend validation.
 
+[0.2.1]: https://github.com/AlexisSantin/espocrm-inline-edit/releases/tag/v0.2.1
 [0.2.0]: https://github.com/AlexisSantin/espocrm-inline-edit/releases/tag/v0.2.0
 [0.1.3]: https://github.com/AlexisSantin/espocrm-inline-edit/releases/tag/v0.1.3
 [0.1.2]: https://github.com/AlexisSantin/espocrm-inline-edit/releases/tag/v0.1.2

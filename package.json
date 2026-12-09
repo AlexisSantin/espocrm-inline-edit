@@ -1,6 +1,6 @@
 {
   "name": "espocrm-ext-inline-list-edit",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Fast, ACL-aware inline editing for EspoCRM list views.",
   "license": "AGPL-3.0-or-later",
   "scripts": {
