@@ -46,6 +46,11 @@ import {
     createLoadedAttributeModel,
     getLogicAttributeList,
 } from 'inline-list-edit:utils/field-access';
+import {
+    ACTIVE,
+    CELL_CLICK,
+    getValue,
+} from 'inline-list-edit:utils/options';
 
 const ACTIVATION_KEY_LIST = ['Enter', ' '];
 
@@ -96,6 +101,12 @@ export default class ListInlineEditSetupHandler {
                 this.view.getMetadata(),
                 isAdministration
             ) ||
+            // The user's option (the administrator's value until they choose).
+            getValue(
+                this.view.getConfig(),
+                this.view.getPreferences(),
+                ACTIVE
+            ) !== true ||
             !this.view.getAcl().checkScope(entityType, 'edit')
         ) {
             return;
@@ -299,6 +310,13 @@ export default class ListInlineEditSetupHandler {
                 return initInlineEdit.call(this);
             }
 
+            // Without the option, only the pencil button opens the editor.
+            const opensOnCellClick = getValue(
+                this.getConfig(),
+                this.getPreferences(),
+                CELL_CLICK
+            ) === true;
+
             const restoreInlineControls = () => {
                 const cell = this.$el.get(0);
 
@@ -307,6 +325,7 @@ export default class ListInlineEditSetupHandler {
                 }
 
                 if (
+                    opensOnCellClick &&
                     this._inlineListEditActivationCell !== cell
                 ) {
                     this._inlineListEditActivationCell
@@ -345,9 +364,10 @@ export default class ListInlineEditSetupHandler {
                     !this.readOnly &&
                     isFieldInlineEditable(this);
 
+                // The outline on hover shows that a click on the cell edits it.
                 cell.classList.toggle(
                     'inline-list-edit-cell-enabled',
-                    isEditable
+                    isEditable && opensOnCellClick
                 );
 
                 if (this._isInlineEditMode && this.isEditMode()) {

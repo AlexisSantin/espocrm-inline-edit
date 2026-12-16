@@ -1,17 +1,26 @@
 {
     "labels": {
-        "Activation": "Activation"
+        "Activation": "Activation",
+        "Options": "Options"
     },
     "fields": {
         "inlineListEditEnabled": "Activer l’édition en ligne",
         "inlineListEditAllEntities": "Activer pour toutes les entités",
         "inlineListEditAdminEnabled": "Activer dans l’administration",
-        "inlineListEditEntityList": "Entités activées"
+        "inlineListEditEntityList": "Entités activées",
+        "inlineListEditActive": "Modifier les champs directement dans les listes",
+        "inlineListEditActiveUserEditable": "Modifiable par les utilisateurs",
+        "inlineListEditCellClick": "Commencer l’édition d’un clic sur l’espace vide d’une cellule",
+        "inlineListEditCellClickUserEditable": "Modifiable par les utilisateurs"
     },
     "tooltips": {
-        "inlineListEditEnabled": "Active ou désactive globalement Inline List Edit.",
+        "inlineListEditEnabled": "Active ou désactive globalement Inline List Edit. Désactivé, les options d’Inline List Edit disparaissent aussi des Préférences des utilisateurs.",
         "inlineListEditAllEntities": "Rend l’édition en ligne disponible pour toutes les entités compatibles.",
         "inlineListEditAdminEnabled": "Active ou désactive l’édition en ligne dans toutes les listes de l’espace Administration, selon la compatibilité de l’entité et les ACL.",
-        "inlineListEditEntityList": "Entités pour lesquelles l’édition en ligne est disponible lorsque l’option toutes les entités est désactivée."
+        "inlineListEditEntityList": "Entités pour lesquelles l’édition en ligne est disponible lorsque l’option toutes les entités est désactivée.",
+        "inlineListEditActive": "Les champs des listes activées se modifient sur place. Désactivé, les listes sont celles d’EspoCRM. Cette valeur s’applique à chaque utilisateur qui n’en a pas choisi une autre.",
+        "inlineListEditActiveUserEditable": "Affiche l’option dans les Préférences de chaque utilisateur (Interface utilisateur). Un utilisateur qui n’a rien choisi suit votre valeur, même quand vous la changez. Décoché, votre valeur s’applique à tout le monde.",
+        "inlineListEditCellClick": "Un clic sur l’espace vide d’une cellule modifiable ouvre son éditeur. Désactivé, seul le bouton crayon l’ouvre, et un clic sur la ligne garde son action habituelle. Cette valeur s’applique à chaque utilisateur qui n’en a pas choisi une autre.",
+        "inlineListEditCellClickUserEditable": "Affiche l’option dans les Préférences de chaque utilisateur (Interface utilisateur). Un utilisateur qui n’a rien choisi suit votre valeur, même quand vous la changez. Décoché, votre valeur s’applique à tout le monde."
     }
 }

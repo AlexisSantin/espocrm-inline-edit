@@ -1,0 +1,8 @@
+{
+    "viewSetupHandlers": {
+        "record/edit": [
+            "__APPEND__",
+            "inline-list-edit:handlers/preferences-edit"
+        ]
+    }
+}

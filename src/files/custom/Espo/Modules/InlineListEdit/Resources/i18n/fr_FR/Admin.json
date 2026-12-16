@@ -3,7 +3,7 @@
         "Inline List Edit": "Édition en ligne des listes"
     },
     "descriptions": {
-        "inlineListEdit": "Choisir les entités pour lesquelles l’édition en ligne est disponible."
+        "inlineListEdit": "Choisir les entités pour lesquelles l’édition en ligne est disponible, régler ses options et choisir celles que les utilisateurs peuvent changer."
     },
     "keywords": {
         "inlineListEdit": "édition,en ligne,liste,entité,configuration"

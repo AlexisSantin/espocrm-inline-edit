@@ -3,7 +3,7 @@
         "Inline List Edit": "Inline List Edit"
     },
     "descriptions": {
-        "inlineListEdit": "Choose where inline editing is available in record lists."
+        "inlineListEdit": "Choose where inline editing is available in record lists, set its options and choose which ones users can change."
     },
     "keywords": {
         "inlineListEdit": "inline,list,edit,entity,configuration"

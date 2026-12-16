@@ -1,0 +1,10 @@
+{
+    "fields": {
+        "inlineListEditActive": "Modifier les champs directement dans les listes",
+        "inlineListEditCellClick": "Commencer l’édition d’un clic sur l’espace vide d’une cellule"
+    },
+    "tooltips": {
+        "inlineListEditActive": "Les champs des listes activées se modifient sur place. Désactivé, les listes sont celles d’EspoCRM. Tant que vous ne le changez pas, ce réglage suit celui de l’administrateur.",
+        "inlineListEditCellClick": "Un clic sur l’espace vide d’une cellule modifiable ouvre son éditeur. Désactivé, seul le bouton crayon l’ouvre. Tant que vous ne le changez pas, ce réglage suit celui de l’administrateur."
+    }
+}

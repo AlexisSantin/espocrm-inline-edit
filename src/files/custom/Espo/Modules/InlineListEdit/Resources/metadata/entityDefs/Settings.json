@@ -20,6 +20,26 @@
             "translation": "Global.scopeNamesPlural",
             "view": "inline-list-edit:views/fields/entity-list",
             "tooltip": true
+        },
+        "inlineListEditActive": {
+            "type": "bool",
+            "default": true,
+            "tooltip": true
+        },
+        "inlineListEditActiveUserEditable": {
+            "type": "bool",
+            "default": true,
+            "tooltip": true
+        },
+        "inlineListEditCellClick": {
+            "type": "bool",
+            "default": true,
+            "tooltip": true
+        },
+        "inlineListEditCellClickUserEditable": {
+            "type": "bool",
+            "default": true,
+            "tooltip": true
         }
     }
 }

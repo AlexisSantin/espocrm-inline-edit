@@ -4,6 +4,21 @@ All notable changes to Inline List Edit are documented in this file.
 
 The project follows [Semantic Versioning](https://semver.org/).
 
+## [0.3.0] - 2026-12-16
+
+### Added
+
+- Two options in **Administration → Customization → Inline List Edit**, each
+  with **Users can change it**: edit fields directly in lists, and start
+  editing with a click on the empty space of a cell. Users may change them in
+  **Preferences → User Interface**; a user who has not chosen follows the
+  administrator's value.
+
+### Changed
+
+- Turning off the click on empty cell space also removes the outline shown
+  on hover, so a click on the row keeps its usual action.
+
 ## [0.2.1] - 2026-12-09
 
 ### Changed
@@ -73,6 +88,7 @@ The project follows [Semantic Versioning](https://semver.org/).
 - Long-text cells not opening from their empty area.
 - Pipeline changes failing `pipelineStage.valid` backend validation.
 
+[0.3.0]: https://github.com/AlexisSantin/espocrm-inline-edit/releases/tag/v0.3.0
 [0.2.1]: https://github.com/AlexisSantin/espocrm-inline-edit/releases/tag/v0.2.1
 [0.2.0]: https://github.com/AlexisSantin/espocrm-inline-edit/releases/tag/v0.2.0
 [0.1.3]: https://github.com/AlexisSantin/espocrm-inline-edit/releases/tag/v0.1.3

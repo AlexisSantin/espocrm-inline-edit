@@ -40,6 +40,10 @@ class AfterInstall
             'inlineListEditAllEntities' => true,
             'inlineListEditAdminEnabled' => false,
             'inlineListEditEntityList' => [],
+            'inlineListEditActive' => true,
+            'inlineListEditActiveUserEditable' => true,
+            'inlineListEditCellClick' => true,
+            'inlineListEditCellClickUserEditable' => true,
         ];
         $hasChanges = false;
 

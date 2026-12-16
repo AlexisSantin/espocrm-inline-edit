@@ -40,6 +40,10 @@ class AfterUninstall
             'inlineListEditAdminEnabled',
             'inlineListEditAdminUsersEnabled',
             'inlineListEditEntityList',
+            'inlineListEditActive',
+            'inlineListEditActiveUserEditable',
+            'inlineListEditCellClick',
+            'inlineListEditCellClickUserEditable',
         ] as $name) {
             $configWriter->remove($name);
         }

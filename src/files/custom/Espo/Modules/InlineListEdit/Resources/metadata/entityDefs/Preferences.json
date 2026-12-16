@@ -1,0 +1,14 @@
+{
+    "fields": {
+        "inlineListEditActive": {
+            "type": "bool",
+            "view": "inline-list-edit:views/preferences/fields/bool-option",
+            "tooltip": true
+        },
+        "inlineListEditCellClick": {
+            "type": "bool",
+            "view": "inline-list-edit:views/preferences/fields/bool-option",
+            "tooltip": true
+        }
+    }
+}

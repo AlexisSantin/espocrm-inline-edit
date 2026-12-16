@@ -1,17 +1,26 @@
 {
     "labels": {
-        "Activation": "Activation"
+        "Activation": "Activation",
+        "Options": "Options"
     },
     "fields": {
         "inlineListEditEnabled": "Enable inline list editing",
         "inlineListEditAllEntities": "Enable for all entities",
         "inlineListEditAdminEnabled": "Enable in Administration",
-        "inlineListEditEntityList": "Enabled entities"
+        "inlineListEditEntityList": "Enabled entities",
+        "inlineListEditActive": "Edit fields directly in lists",
+        "inlineListEditActiveUserEditable": "Users can change it",
+        "inlineListEditCellClick": "Start editing with a click on the empty space of a cell",
+        "inlineListEditCellClickUserEditable": "Users can change it"
     },
     "tooltips": {
-        "inlineListEditEnabled": "Globally enables or disables Inline List Edit.",
+        "inlineListEditEnabled": "Globally enables or disables Inline List Edit. When off, the Inline List Edit options also leave the users' Preferences.",
         "inlineListEditAllEntities": "Makes inline editing available for every compatible entity.",
         "inlineListEditAdminEnabled": "Enables or disables inline editing in all Administration lists, subject to entity compatibility and ACL.",
-        "inlineListEditEntityList": "Entities where inline editing is available when the all-entities option is disabled."
+        "inlineListEditEntityList": "Entities where inline editing is available when the all-entities option is disabled.",
+        "inlineListEditActive": "Fields of the enabled lists can be edited in place. When off, lists are as in EspoCRM. This value applies to every user who has not chosen another one.",
+        "inlineListEditActiveUserEditable": "Shows the option in each user's Preferences (User Interface). A user who has not chosen follows your value, even after you change it. When unticked, your value applies to everyone.",
+        "inlineListEditCellClick": "A click on the empty space of an editable cell opens its editor. When off, only the pencil button does, and a click on the row keeps its usual action. This value applies to every user who has not chosen another one.",
+        "inlineListEditCellClickUserEditable": "Shows the option in each user's Preferences (User Interface). A user who has not chosen follows your value, even after you change it. When unticked, your value applies to everyone."
     }
 }

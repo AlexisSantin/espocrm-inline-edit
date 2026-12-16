@@ -27,5 +27,27 @@
                 false
             ]
         ]
+    },
+    {
+        "name": "inlineListEditOptions",
+        "label": "Options",
+        "rows": [
+            [
+                {
+                    "name": "inlineListEditActive"
+                },
+                {
+                    "name": "inlineListEditActiveUserEditable"
+                }
+            ],
+            [
+                {
+                    "name": "inlineListEditCellClick"
+                },
+                {
+                    "name": "inlineListEditCellClickUserEditable"
+                }
+            ]
+        ]
     }
 ]

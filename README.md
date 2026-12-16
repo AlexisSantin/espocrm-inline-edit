@@ -4,7 +4,7 @@ Inline List Edit adds fast, focused field editing directly to EspoCRM record
 list views. It keeps EspoCRM's native navigation, validation and permissions
 while reducing the need to open a full record form for small updates.
 
-Current version: **0.2.1**. See the [release notes and download](https://github.com/AlexisSantin/espocrm-inline-edit/releases/tag/v0.2.1).
+Current version: **0.3.0**. See the [release notes and download](https://github.com/AlexisSantin/espocrm-inline-edit/releases/tag/v0.3.0).
 
 ## Features
 
@@ -97,7 +97,7 @@ After installation, open:
 
 **Administration → Customization → Inline List Edit**
 
-The page provides four settings:
+The **Activation** panel decides where inline editing is available:
 
 - **Enable inline list editing** — global on/off switch.
 - **Enable in Administration** — enables inline editing in Administration lists
@@ -131,10 +131,39 @@ The settings are stored under these EspoCRM configuration keys:
 `inlineListEditAllEntities` is disabled. Selection-mode lists are left
 unchanged; inline editing is attached to record list views.
 
+### Options for each user
+
+The **Options** panel sets two options for everyone. For each one,
+**Users can change it** decides whether users may choose for themselves.
+
+| Option | Default | When off |
+| --- | --- | --- |
+| Edit fields directly in lists | On | Lists are as in EspoCRM for that user |
+| Start editing with a click on the empty space of a cell | On | Only the pencil button opens the editor |
+
+- An option users can change shows in their **Preferences → User
+  Interface**. A user who has not chosen follows the administrator's value,
+  even after the administrator changes it; only a different choice is kept.
+- When **Users can change it** is unticked, the option leaves the Preferences
+  and the administrator's value applies to everyone, whatever they had chosen
+  before.
+- When **Enable inline list editing** is off, the options also leave the
+  Preferences.
+
+Turning off the click on empty cell space leaves a click on the row to its
+usual action, for example the quick view of the Quick View extension.
+
+| Setting | Key | Default |
+| --- | --- | --- |
+| Edit fields directly in lists | `inlineListEditActive` | `true` |
+| Users can change it | `inlineListEditActiveUserEditable` | `true` |
+| Start editing with a click on the empty space of a cell | `inlineListEditCellClick` | `true` |
+| Users can change it | `inlineListEditCellClickUserEditable` | `true` |
+
 ## Installation
 
-1. Download `inline-list-edit-0.2.1.zip` from the
-  [v0.2.1 GitHub release](https://github.com/AlexisSantin/espocrm-inline-edit/releases/tag/v0.2.1),
+1. Download `inline-list-edit-0.3.0.zip` from the
+  [v0.3.0 GitHub release](https://github.com/AlexisSantin/espocrm-inline-edit/releases/tag/v0.3.0),
    or choose the asset from the [latest release](https://github.com/AlexisSantin/espocrm-inline-edit/releases/latest).
 2. In EspoCRM, open **Administration → Extensions**.
 3. Upload the ZIP file.
@@ -148,12 +177,15 @@ Do not unzip the package before uploading it to EspoCRM.
 ### Upgrade
 
 Download the newer ZIP and install it from **Administration → Extensions**.
-Existing Inline List Edit settings are preserved.
+Existing Inline List Edit settings are preserved. Upgrading from 0.2 adds the
+options, on for everyone, so nothing changes for users.
 
 ### Uninstall
 
 Uninstall the extension from **Administration → Extensions**. The extension's
-four configuration keys are removed. CRM records are not modified or deleted.
+configuration keys are removed. The users' own choices stay in their
+preferences and apply again after a reinstallation. CRM records are not
+modified or deleted.
 
 ## Requirements and compatibility
 
@@ -163,7 +195,7 @@ four configuration keys are removed. CRM records are not modified or deleted.
   maintain a separate browser support matrix.
 
 The installable manifest declares the EspoCRM and PHP requirements above.
-Version 0.2.1 has been developed and tested against EspoCRM 10.0.3 and
+Version 0.3.0 has been developed and tested against EspoCRM 10.0.3 and
 10.0.11.
 
 Because the extension integrates with native frontend field views, test it on
@@ -172,8 +204,9 @@ a staging instance before upgrading EspoCRM to a new major version.
 ## Usage
 
 In a record list view, hover an editable cell and use its pencil control, or
-click unused space inside the cell. Native links and other controls retain
-their normal EspoCRM behavior.
+click unused space inside the cell (unless that
+[option](#options-for-each-user) is off). Native links and other controls
+retain their normal EspoCRM behavior.
 
 | Action | Result |
 | --- | --- |
@@ -348,7 +381,7 @@ For a release:
 5. Monitor the **Actions** run. When it succeeds, the **Releases** page
    contains `inline-list-edit-<version>.zip` for download.
 
-The [v0.2.1 release](https://github.com/AlexisSantin/espocrm-inline-edit/releases/tag/v0.2.1)
+The [v0.3.0 release](https://github.com/AlexisSantin/espocrm-inline-edit/releases/tag/v0.3.0)
 already includes its downloadable ZIP asset.
 
 ## Support

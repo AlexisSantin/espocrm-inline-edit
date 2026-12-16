@@ -1,0 +1,10 @@
+{
+    "fields": {
+        "inlineListEditActive": "Edit fields directly in lists",
+        "inlineListEditCellClick": "Start editing with a click on the empty space of a cell"
+    },
+    "tooltips": {
+        "inlineListEditActive": "Fields of the enabled lists can be edited in place. When off, lists are as in EspoCRM. Until you change it, this follows the administrator's setting.",
+        "inlineListEditCellClick": "A click on the empty space of an editable cell opens its editor. When off, only the pencil button does. Until you change it, this follows the administrator's setting."
+    }
+}
