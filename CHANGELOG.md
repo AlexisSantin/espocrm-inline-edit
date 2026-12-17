@@ -19,6 +19,11 @@ The project follows [Semantic Versioning](https://semver.org/).
 - Turning off the click on empty cell space also removes the outline shown
   on hover, so a click on the row keeps its usual action.
 
+### Fixed
+
+- With several extensions that add options to the Preferences, each tab of
+  the Preferences was shown once per extension.
+
 ## [0.2.1] - 2026-12-09
 
 ### Changed
