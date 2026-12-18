@@ -4,7 +4,7 @@ All notable changes to Inline List Edit are documented in this file.
 
 The project follows [Semantic Versioning](https://semver.org/).
 
-## [0.3.0] - 2026-12-16
+## [0.3.0] - 2026-12-18
 
 ### Added
 
